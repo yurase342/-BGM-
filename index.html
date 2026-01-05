@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>化石探検隊 - 才能の化石メンバーシップ</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <script src="config.js"></script>
+</head>
+<body>
+    <!-- 背景音楽 -->
+    <audio id="bgm" loop>
+        <source src="化石神社のバフ.mp3" type="audio/mpeg">
+    </audio>
+    
+    <!-- ナビゲーション -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <img src="背景透過 化石さんキャラ.png" alt="化石さんキャラ" class="nav-logo">
+                <h1>化石探検隊</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#about">About</a></li>
+                <li><a href="#videos">最新動画</a></li>
+                <li><a href="#benefits">特典</a></li>
+                <li><a href="#plans">プラン一覧</a></li>
+                <li><a href="#join">加入方法</a></li>
+                <li><a href="#contact">お問い合わせ</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ヒーローセクション -->
+    <section class="hero">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">化石探検隊</h1>
+                <p class="hero-subtitle">才能の化石メンバーシップ</p>
+                <p class="hero-description">限定動画・Discord・ライブ配信・先行公開など、メンバー限定の特別なコンテンツをお楽しみください</p>
+                <div class="hero-buttons">
+                    <a href="https://www.youtube.com/@pwc-kaseki/join" target="_blank" class="btn btn-primary btn-hero">今すぐメンバーシップに加入</a>
+                    <a href="#benefits" class="btn btn-secondary btn-hero">特典を見る</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About セクション -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>化石探検隊について</h2>
+                <p class="section-subtitle">才能の化石メンバーシップコミュニティ</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        化石探検隊は、才能の化石YouTubeチャンネルのメンバーシッププログラムです。
+                        メンバーになると、特別なコンテンツ、限定動画、コミュニティへのアクセスなど、
+                        様々な特典をお楽しみいただけます。
+                    </p>
+                    <p>
+                        一緒に才能の化石を探検し、特別な体験を共有しましょう。
+                    </p>
+                </div>
+                <div class="about-image">
+                    <div class="youtube-embed">
+                        <iframe 
+                            src="https://www.youtube.com/embed?listType=user_uploads&list=pwc-kaseki" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 最新動画セクション -->
+    <section id="videos" class="section videos-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>最新動画</h2>
+                <p class="section-subtitle">才能の化石チャンネルの最新動画</p>
+            </div>
+            <div id="videos-container" class="videos-grid">
+                <div class="video-loading">
+                    <p>動画を読み込んでいます...</p>
+                </div>
+            </div>
+            <div class="videos-cta">
+                <a href="https://www.youtube.com/@pwc-kaseki" target="_blank" class="btn btn-secondary btn-large">チャンネルで全て見る</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 特典セクション -->
+    <section id="benefits" class="section benefits-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>メンバーシップ特典</h2>
+                <p class="section-subtitle">化石探検隊メンバー限定の特別な特典</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎬</div>
+                    <h3>限定動画</h3>
+                    <p>メンバー限定の特別な動画コンテンツにアクセスできます</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">💬</div>
+                    <h3>限定Discord</h3>
+                    <p>メンバー専用のDiscordサーバーで他のメンバーと交流し、特別な情報を共有できます</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">📺</div>
+                    <h3>限定ライブ配信</h3>
+                    <p>メンバー限定のライブ配信に参加し、リアルタイムで交流できます</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚡</div>
+                    <h3>一般動画の先行公開</h3>
+                    <p>一般公開される動画をメンバーは先行して視聴できます</p>
+                </div>
+            </div>
+            <div class="benefits-cta">
+                <a href="https://www.youtube.com/@pwc-kaseki/join" target="_blank" class="btn btn-primary btn-large">メンバーシップに加入して特典を利用する</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- メンバーシッププラン一覧セクション -->
+    <section id="plans" class="section plans-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>メンバーシッププラン一覧</h2>
+                <p class="section-subtitle">あなたに合ったプランを選択してください</p>
+            </div>
+            <div class="plans-grid">
+                <div class="plan-card plan-blue">
+                    <div class="plan-header">
+                        <div class="plan-icon">🟦</div>
+                        <h3 class="plan-title">化石探検隊</h3>
+                    </div>
+                    <p class="plan-description">🔰ここから、"俺"を見つける。</p>
+                </div>
+                <div class="plan-card plan-yellow">
+                    <div class="plan-header">
+                        <div class="plan-icon">🟨</div>
+                        <h3 class="plan-title">ベテラン探検隊</h3>
+                    </div>
+                    <p class="plan-description">"正解"は、自分で創る時代へ。</p>
+                </div>
+                <div class="plan-card plan-red">
+                    <div class="plan-header">
+                        <div class="plan-icon">🟥</div>
+                        <h3 class="plan-title">エゴイスト</h3>
+                    </div>
+                    <p class="plan-description">"お前の存在"を証明する場所だ</p>
+                </div>
+            </div>
+            <div class="plans-cta">
+                <a href="https://www.youtube.com/@pwc-kaseki/join" target="_blank" class="btn btn-primary btn-large">プランを選択して加入する</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 加入方法セクション -->
+    <section id="join" class="section join-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>メンバーシップに加入する</h2>
+                <p class="section-subtitle">簡単な手順で化石探検隊のメンバーになれます</p>
+            </div>
+            <div class="join-steps">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>YouTubeチャンネルにアクセス</h3>
+                    <p>才能の化石YouTubeチャンネルを開きます</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>メンバーシップボタンをクリック</h3>
+                    <p>チャンネルページの「参加」ボタンをクリックします</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>プランを選択</h3>
+                    <p>お好みのメンバーシッププランを選択します</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <h3>完了</h3>
+                    <p>手続きが完了すると、すぐに特典を利用できます</p>
+                </div>
+            </div>
+            <div class="join-cta">
+                <a href="https://www.youtube.com/@pwc-kaseki/join" target="_blank" class="btn btn-primary btn-large btn-join">今すぐメンバーシップに加入する</a>
+                <p class="join-note">※YouTubeチャンネルページから「参加」ボタンをクリックして加入できます</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- お問い合わせセクション -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>お問い合わせ</h2>
+                <p class="section-subtitle">ご質問やお問い合わせはこちらから</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📺</div>
+                        <h3>YouTubeチャンネル</h3>
+                        <a href="https://www.youtube.com/@pwc-kaseki" target="_blank">才能の化石</a>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">💌</div>
+                        <h3>コメント欄</h3>
+                        <p>動画のコメント欄からもお問い合わせいただけます</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>🦴 化石探検隊</h3>
+                    <p>才能の化石メンバーシップ</p>
+                </div>
+                <div class="footer-links">
+                    <a href="https://www.youtube.com/@pwc-kaseki" target="_blank">YouTubeチャンネル</a>
+                    <a href="#about">About</a>
+                    <a href="#videos">最新動画</a>
+                    <a href="#benefits">特典</a>
+                    <a href="#plans">プラン一覧</a>
+                    <a href="#join">加入方法</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 化石探検隊. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
